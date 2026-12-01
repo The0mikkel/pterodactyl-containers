@@ -24,11 +24,12 @@ jobs:
     uses: the0mikkel/ci/.github/workflows/docker.yml@v1.4.4
     needs:
       - get_version
+    permissions: 
+      packages: write
     with:
       context: ./manifest/images/daemon
       dockerfile: ./manifest/images/daemon/Dockerfile
       platforms: linux/amd64
-      push: true
       arguments: VERSION=${{ needs.get_version.outputs.version }}
       image_name: ${{ github.repository }}-wings
       semver: ${{ needs.get_version.outputs.version }}

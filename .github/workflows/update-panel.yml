@@ -24,6 +24,8 @@ jobs:
     uses: the0mikkel/ci/.github/workflows/docker.yml@v1.4.4
     needs:
       - get_version
+    permissions: 
+      packages: write
     with:
       context: ./manifest/images/panel
       dockerfile: ./manifest/images/panel/Dockerfile
