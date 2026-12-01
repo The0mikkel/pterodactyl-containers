@@ -26,7 +26,7 @@ jobs:
       - get_version
     with:
       context: ./manifest/images/panel
-      file: ./manifest/images/panel/Dockerfile
+      dockerfile: ./manifest/images/panel/Dockerfile
       platforms: linux/amd64
       build-args: VERSION=${{ needs.get_version.outputs.version }}
       image_name: ${{ github.repository }}-panel
