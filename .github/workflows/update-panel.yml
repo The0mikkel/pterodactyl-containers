@@ -26,6 +26,7 @@ jobs:
       - get_version
     permissions: 
       packages: write
+      contents: none
     with:
       context: ./manifest/images/panel
       dockerfile: ./manifest/images/panel/Dockerfile
