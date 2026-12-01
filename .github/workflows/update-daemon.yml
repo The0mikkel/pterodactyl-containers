@@ -29,6 +29,6 @@ jobs:
       dockerfile: ./manifest/images/daemon/Dockerfile
       platforms: linux/amd64
       push: true
-      build-args: VERSION=${{ needs.get_version.outputs.version }}
+      arguments: VERSION=${{ needs.get_version.outputs.version }}
       image_name: ${{ github.repository }}-wings
       semver: ${{ needs.get_version.outputs.version }}

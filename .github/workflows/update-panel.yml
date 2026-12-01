@@ -28,6 +28,6 @@ jobs:
       context: ./manifest/images/panel
       dockerfile: ./manifest/images/panel/Dockerfile
       platforms: linux/amd64
-      build-args: VERSION=${{ needs.get_version.outputs.version }}
+      arguments: VERSION=${{ needs.get_version.outputs.version }}
       image_name: ${{ github.repository }}-panel
       semver: ${{ needs.get_version.outputs.version }}
