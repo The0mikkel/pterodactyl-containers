@@ -8,6 +8,9 @@ Pterodactyl, a free an open source agnostic game panel... In a Container!
 
 Refer to the github wiki for the quick overview and detailed setup.
 
+Images:
+
+
 ## Contributing
 
 All issues regarding Pterodactyl Panel/Node are to be reported to https://github.com/Pterodactyl/Panel/issues.
