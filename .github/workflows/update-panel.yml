@@ -3,7 +3,7 @@ name: Update Panel Image
 on:
   push:
     branches:
-      - main
+      - master
 jobs:
   get_version:
     name: Get Panel Version

@@ -3,7 +3,7 @@ name: Update Wings Image
 on:
   push:
     branches:
-      - main
+      - master
 jobs:
   get_version:
     name: Get Wings Version
