@@ -26,7 +26,7 @@ jobs:
       - get_version
     permissions: 
       packages: write
-      contents: none
+      contents: read
     with:
       context: ./manifest/images/daemon
       dockerfile: ./manifest/images/daemon/Dockerfile
