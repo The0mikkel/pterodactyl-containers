@@ -50,7 +50,8 @@ ENV NODE_OPTIONS=--openssl-legacy-provider
 #USER root
 
 RUN \
-    microdnf install -y findutils git yarnpkg
+    microdnf install -y findutils git yarnpkg && \
+    apk add --update nodejs npm 
 
 RUN \
     git clone https://github.com/pterodactyl/panel ./ --depth 1 --branch ${GIT_BRANCH} && \
