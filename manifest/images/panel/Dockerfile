@@ -50,7 +50,7 @@ ENV NODE_OPTIONS=--openssl-legacy-provider
 #USER root
 
 RUN \
-    microdnf install -y findutils git yarnpkg nodejs npm
+    microdnf install -y findutils git yarnpkg nodejs:22 npm
 
 RUN \
     git clone https://github.com/pterodactyl/panel ./ --depth 1 --branch ${GIT_BRANCH} && \
@@ -63,8 +63,8 @@ RUN \
     chown -R caddy:caddy *;
 
 RUN \
-    npm install --production && \
-    npm run build:production && \
+    npm ci --no-audit --no-fund && \
+    npm run build:force && \
     rm -rf node_modules
 
 # Remove persistent data folders as they will be symlinked further down
